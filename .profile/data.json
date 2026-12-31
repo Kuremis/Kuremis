@@ -1,5 +1,5 @@
 {
- "key": "2d860fe",
+ "key": "90ceca5f",
  "stars": 0,
  "contributions": 24,
  "repos": 6,
@@ -120,15 +120,19 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
